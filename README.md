@@ -45,4 +45,4 @@ The project uses customer-related travel data containing information about custo
 To identify potential customers who are likely to purchase holiday packages and help the travel company improve its marketing strategy.
 
 ## Author
-Sakshi Terdale
+Shravani Shinde
